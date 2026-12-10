@@ -423,3 +423,16 @@ body {
     }
 
 }
+/* Footer */
+
+.footer {
+    background-color: #111827;
+    padding: 25px 8%;
+    text-align: center;
+    color: #94a3b8;
+    font-size: 14px;
+}
+
+.footer p {
+    margin: 5px 0;
+}
